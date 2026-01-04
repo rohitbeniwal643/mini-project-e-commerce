@@ -1,0 +1,42 @@
+body {
+  font-family: Arial;
+  background-color: rgb(203, 162, 240);
+}
+
+.app {
+  padding: 20px;
+}
+
+.layout {
+  display: flex;
+  gap: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.card img {
+  height: 100px;
+  object-fit: contain;
+}
+
+.cart {
+  width: 300px;
+  border: 1px solid #dfdfdf;
+  padding: 10px;
+  color: rgb(23, 175, 201);
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
